@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta FIPE</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Consulta Tabela FIPE</h1>
+
+        <div class="form">
+
+            <select id="marca">
+                <option value="">Selecione uma marca</option>
+            </select>
+
+            <select id="modelo" disabled>
+                <option value="">Selecione um modelo</option>
+            </select>
+
+            <select id="ano" disabled>
+                <option value="">Selecione um ano</option>
+            </select>
+
+        </div>
+
+        <div id="resultado" class="resultado">
+
+            <h2>Resultado</h2>
+
+            <p><strong>Marca:</strong> <span id="resMarca">-</span></p>
+
+            <p><strong>Modelo:</strong> <span id="resModelo">-</span></p>
+
+            <p><strong>Ano:</strong> <span id="resAno">-</span></p>
+
+            <p><strong>Valor:</strong> <span id="resValor">-</span></p>
+
+            <p><strong>Combustível:</strong> <span id="resCombustivel">-</span></p>
+
+            <p><strong>Mês de Referência:</strong> <span id="resReferencia">-</span></p>
+
+        </div>
+
+    </div>
+
+    <script src="./js/app.js"></script>
+
+</body>
+</html>
